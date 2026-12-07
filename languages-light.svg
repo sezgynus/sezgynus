@@ -125,8 +125,8 @@
       <g class="stagger" style="animation-delay: 100ms">
         <path
           data-testid="lang-pie"
-          size="74.81626341583035"
-          d="M 150 100 L 240 100 A 90 90 0 1 1 148.96101717344675 10.005997340455366 Z"
+          size="74.2181280916472"
+          d="M 150 100 L 240 100 A 90 90 0 1 1 145.5803967411728 10.108581571795384 Z"
           fill="#3572A5"
         />
       </g>
@@ -134,8 +134,8 @@
       <g class="stagger" style="animation-delay: 200ms">
         <path
           data-testid="lang-pie"
-          size="6.8053735168868"
-          d="M 150 100 L 148.96101717344675 10.005997340455366 A 90 90 0 0 1 186.37352906302561 17.677667771732615 Z"
+          size="6.7509664386812736"
+          d="M 150 100 L 145.5803967411728 10.108581571795384 A 90 90 0 0 1 182.9686537696567 16.255938308340333 Z"
           fill="#f34b7d"
         />
       </g>
@@ -143,8 +143,8 @@
       <g class="stagger" style="animation-delay: 300ms">
         <path
           data-testid="lang-pie"
-          size="6.780660171451915"
-          d="M 150 100 L 186.37352906302561 17.677667771732615 A 90 90 0 0 1 217.14335376186278 40.06862219496911 Z"
+          size="6.726450669604901"
+          d="M 150 100 L 182.9686537696567 16.255938308340333 A 90 90 0 0 1 214.4166932529715 37.14707938088655 Z"
           fill="#555555"
         />
       </g>
@@ -152,8 +152,8 @@
       <g class="stagger" style="animation-delay: 400ms">
         <path
           data-testid="lang-pie"
-          size="3.8892718475553445"
-          d="M 150 100 L 217.14335376186278 40.06862219496911 A 90 90 0 0 1 229.64863008789422 58.09420415835306 Z"
+          size="3.858178195304306"
+          d="M 150 100 L 214.4166932529715 37.14707938088655 A 90 90 0 0 1 227.62098688949942 54.44802535234989 Z"
           fill="#89e051"
         />
       </g>
@@ -161,8 +161,8 @@
       <g class="stagger" style="animation-delay: 500ms">
         <path
           data-testid="lang-pie"
-          size="3.885016595210028"
-          d="M 150 100 L 229.64863008789422 58.09420415835306 A 90 90 0 0 1 237.4154475461603 78.58646385333574 Z"
+          size="3.853956962524053"
+          d="M 150 100 L 227.62098688949942 54.44802535234989 A 90 90 0 0 1 236.27932975195807 74.38989930607679 Z"
           fill="#7355dd"
         />
       </g>
@@ -170,8 +170,8 @@
       <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-pie"
-          size="1.9601496871439632"
-          d="M 150 100 L 237.4154475461603 78.58646385333574 A 90 90 0 0 1 239.38393675024088 89.4875382983366 Z"
+          size="1.9444788327730234"
+          d="M 150 100 L 236.27932975195807 74.38989930607679 A 90 90 0 0 1 238.75733507107793 85.09579015578481 Z"
           fill="#f1e05a"
         />
       </g>
@@ -179,8 +179,8 @@
       <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-pie"
-          size="1.5520064987567166"
-          d="M 150 100 L 239.38393675024088 89.4875382983366 A 90 90 0 0 1 239.9827892340399 98.23998816414358 Z"
+          size="1.5395986362428054"
+          d="M 150 100 L 238.75733507107793 85.09579015578481 A 90 90 0 0 1 239.7818947561835 93.73810140695424 Z"
           fill="#012456"
         />
       </g>
@@ -188,9 +188,9 @@
       <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-pie"
-          size="0.3112582671648988"
-          d="M 150 100 L 239.9827892340399 98.23998816414358 A 90 90 0 0 1 240 99.99999999999997 Z"
-          fill="#427819"
+          size="1.1082421732224468"
+          d="M 150 100 L 239.7818947561835 93.73810140695424 A 90 90 0 0 1 240 100.00000000000006 Z"
+          fill="#e34c26"
         />
       </g>
     
@@ -202,56 +202,56 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 74.82%
+        Python 74.22%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 6.81%
+        C++ 6.75%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#555555" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C 6.78%
+        C 6.73%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell 3.89%
+        Shell 3.86%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# 3.89%
+        C# 3.85%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 1.96%
+        JavaScript 1.94%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#012456" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PowerShell 1.55%
+        PowerShell 1.54%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#427819" />
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Makefile 0.31%
+        HTML 1.11%
       </text>
     </g>
   </g></g>
